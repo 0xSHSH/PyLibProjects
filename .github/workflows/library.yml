@@ -1,0 +1,25 @@
+name: PyLib
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python build.py
+      - run: |
+          mkdir dist/runtime
+          npm pack pyodide@0.27.7 --silent
+          tar -xzf pyodide-0.27.7.tgz --strip-components=1 -C dist/runtime
+          pip install playwright
+          playwright install chromium
+          python -m http.server 8123 --bind 127.0.0.1 -d dist &
+          sleep 1
+          python tests/browser.py

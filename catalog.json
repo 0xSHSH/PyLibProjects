@@ -1,0 +1,2354 @@
+[
+ {
+  "title": "Name badge maker",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/name_badge_maker.py",
+  "sample": "Ada Lovelace",
+  "expected": "Ada • AL"
+ },
+ {
+  "title": "Seconds to stopwatch",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/seconds_to_stopwatch.py",
+  "sample": "3723",
+  "expected": "01:02:03"
+ },
+ {
+  "title": "Fuel economy km per litre",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/fuel_economy_km_per_litre.py",
+  "sample": "430 28",
+  "expected": "15.36"
+ },
+ {
+  "title": "Report card",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/report_card.py",
+  "sample": "81 74 92 67",
+  "expected": "78.5 Pass"
+ },
+ {
+  "title": "Calendar leap rule",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/calendar_leap_rule.py",
+  "sample": "2100",
+  "expected": "False"
+ },
+ {
+  "title": "Bus seats needed",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/bus_seats_needed.py",
+  "sample": "143 32",
+  "expected": "5 buses, 17 empty seats"
+ },
+ {
+  "title": "Podium scores",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/podium_scores.py",
+  "sample": "5 8 9 9 2",
+  "expected": "[9, 8, 5]"
+ },
+ {
+  "title": "Vowel census",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/vowel_census.py",
+  "sample": "Mississippi",
+  "expected": "{'a': 0, 'e': 0, 'i': 4, 'o': 0, 'u': 0}"
+ },
+ {
+  "title": "Shopping basket counts",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/shopping_basket_counts.py",
+  "sample": "tea rice tea corn",
+  "expected": "{'tea': 2, 'rice': 1, 'corn': 1}"
+ },
+ {
+  "title": "Phone privacy mask",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/phone_privacy_mask.py",
+  "sample": "9876543210",
+  "expected": "******3210"
+ },
+ {
+  "title": "Percentage change",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/percentage_change.py",
+  "sample": "70 98",
+  "expected": "40.00%"
+ },
+ {
+  "title": "Times table poster",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/times_table_poster.py",
+  "sample": "13",
+  "expected": "13 × 1 = 13\n13 × 2 = 26\n13 × 3 = 39\n13 × 4 = 52\n13 × 5 = 65\n13 × 6 = 78\n13 × 7 = 91\n13 × 8 = 104\n13 × 9 = 117\n13 × 10 = 130\n13 × 11 = 143\n13 × 12 = 156"
+ },
+ {
+  "title": "Time zone shift by hours",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/time_zone_shift_by_hours.py",
+  "sample": "22 5",
+  "expected": "Day offset 1, hour 3"
+ },
+ {
+  "title": "Mirror phrase checker",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/mirror_phrase_checker.py",
+  "sample": "Never odd or even",
+  "expected": "True"
+ },
+ {
+  "title": "Temperature dashboard Celsius",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/temperature_dashboard_celsius.py",
+  "sample": "21",
+  "expected": "69.8 °F • 294.15 K"
+ },
+ {
+  "title": "Cash denomination breakdown",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/cash_denomination_breakdown.py",
+  "sample": "2876",
+  "expected": "500 5\n200 1\n100 1\n50 1\n20 1\n5 1\n1 1"
+ },
+ {
+  "title": "Missing roll numbers",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/missing_roll_numbers.py",
+  "sample": "1 3 4 7",
+  "expected": "[2, 5, 6]"
+ },
+ {
+  "title": "Countdown in steps",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/countdown_in_steps.py",
+  "sample": "20 3",
+  "expected": "[20, 17, 14, 11, 8, 5, 2, 0]"
+ },
+ {
+  "title": "Alternating team picker",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/alternating_team_picker.py",
+  "sample": "Mo Li Kim Pat Sal",
+  "expected": "{'Blue': ['Mo', 'Kim', 'Sal'], 'Gold': ['Li', 'Pat']}"
+ },
+ {
+  "title": "Character type audit",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/character_type_audit.py",
+  "sample": "A3 b!",
+  "expected": "[2, 1, 1]"
+ },
+ {
+  "title": "Rectangle tile count in cm",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/rectangle_tile_count_in_cm.py",
+  "sample": "250 90",
+  "expected": "27"
+ },
+ {
+  "title": "Goal progress bar",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/goal_progress_bar.py",
+  "sample": "67 100",
+  "expected": "█████████████░░░░░░░ 67.0%"
+ },
+ {
+  "title": "Longest unique words",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/longest_unique_words.py",
+  "sample": "red yellow yellow purple orange",
+  "expected": "['orange', 'purple', 'yellow']"
+ },
+ {
+  "title": "Birthday candle digits",
+  "category": "Everyday Python",
+  "path": "projects/everyday_python/birthday_candle_digits.py",
+  "sample": "100",
+  "expected": "{'1': 1, '0': 2}"
+ },
+ {
+  "title": "URL slug builder",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/url_slug_builder.py",
+  "sample": "My First Post!",
+  "expected": "my-first-post"
+ },
+ {
+  "title": "Anagram verifier",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/anagram_verifier.py",
+  "sample": "listen/silent",
+  "expected": "True"
+ },
+ {
+  "title": "Reading time at 220 wpm",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/reading_time_at_220_wpm.py",
+  "sample": "How long will this take",
+  "expected": "2 seconds"
+ },
+ {
+  "title": "Repeated word editor",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/repeated_word_editor.py",
+  "sample": "A very very fine day",
+  "expected": "A very fine day"
+ },
+ {
+  "title": "Sentence splitter",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/sentence_splitter.py",
+  "sample": "Hello! Next? End.",
+  "expected": "['Hello!', 'Next?', 'End.']"
+ },
+ {
+  "title": "Headline wrapper",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/headline_wrapper.py",
+  "sample": "A practical guide to Python for everyone",
+  "expected": "A practical\nguide to Python\nfor everyone"
+ },
+ {
+  "title": "Acronym generator",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/acronym_generator.py",
+  "sample": "National Institute of Design",
+  "expected": "NID"
+ },
+ {
+  "title": "Line difference viewer",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/line_difference_viewer.py",
+  "sample": "a b c/a c d",
+  "expected": "a\n- b\n  c\n+ d"
+ },
+ {
+  "title": "Hashtag index",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/hashtag_index.py",
+  "sample": "Try #Python and #AI #python",
+  "expected": "['#ai', '#python']"
+ },
+ {
+  "title": "Pangram missing letters",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/pangram_missing_letters.py",
+  "sample": "Quick brown fox jumps over the dog",
+  "expected": "alyz"
+ },
+ {
+  "title": "Letter rotation wheel",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/letter_rotation_wheel.py",
+  "sample": "Python",
+  "expected": "Pbwkrq"
+ },
+ {
+  "title": "Unicode inspector",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/unicode_inspector.py",
+  "sample": "Aé☀",
+  "expected": "U+0041 LATIN CAPITAL LETTER A\nU+00E9 LATIN SMALL LETTER E WITH ACUTE\nU+2600 BLACK SUN WITH RAYS"
+ },
+ {
+  "title": "Accent remover",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/accent_remover.py",
+  "sample": "café naïve",
+  "expected": "cafe naive"
+ },
+ {
+  "title": "Pig Latin translator",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/pig_latin_translator.py",
+  "sample": "apple tree",
+  "expected": "appleway\neetray"
+ },
+ {
+  "title": "Camel to snake names",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/camel_to_snake_names.py",
+  "sample": "parseUserData",
+  "expected": "parse_user_data"
+ },
+ {
+  "title": "Email list extractor",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/email_list_extractor.py",
+  "sample": "Contact a@example.org or b@site.io",
+  "expected": "['a@example.org', 'b@site.io']"
+ },
+ {
+  "title": "Word pair frequencies",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/word_pair_frequencies.py",
+  "sample": "to be or not to be",
+  "expected": "[(('to', 'be'), 2), (('be', 'or'), 1), (('or', 'not'), 1), (('not', 'to'), 1)]"
+ },
+ {
+  "title": "Markdown heading outline",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/markdown_heading_outline.py",
+  "sample": "# Guide;## Tools;### Run",
+  "expected": "Guide\n    Tools\n      Run"
+ },
+ {
+  "title": "Run length packer",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/run_length_packer.py",
+  "sample": "aaaaabbccccc",
+  "expected": "a5b2c5"
+ },
+ {
+  "title": "Alphabetical book index",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/alphabetical_book_index.py",
+  "sample": "cat book bird apple",
+  "expected": "a apple\nb bird book\nc cat"
+ },
+ {
+  "title": "Longest repeated character",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/longest_repeated_character.py",
+  "sample": "abcccdee",
+  "expected": "(3, 'c')"
+ },
+ {
+  "title": "Find overlapping phrases",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/find_overlapping_phrases.py",
+  "sample": "banana/ana",
+  "expected": "[1, 3]"
+ },
+ {
+  "title": "Quote typography fixer",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/quote_typography_fixer.py",
+  "sample": "He said \"hello\" again.",
+  "expected": "He said “hello” again."
+ },
+ {
+  "title": "Bullet list formatter",
+  "category": "Writing tools",
+  "path": "projects/writing_tools/bullet_list_formatter.py",
+  "sample": "apples bananas cherries",
+  "expected": "1. apples\n2. bananas\n3. cherries"
+ },
+ {
+  "title": "Prime factor tree leaves",
+  "category": "Number lab",
+  "path": "projects/number_lab/prime_factor_tree_leaves.py",
+  "sample": "756",
+  "expected": "2\n2\n3\n3\n3\n7"
+ },
+ {
+  "title": "Prime sieve",
+  "category": "Number lab",
+  "path": "projects/number_lab/prime_sieve.py",
+  "sample": "60",
+  "expected": "2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59"
+ },
+ {
+  "title": "Euclidean trace",
+  "category": "Number lab",
+  "path": "projects/number_lab/euclidean_trace.py",
+  "sample": "252 105",
+  "expected": "252 105\n105 42\n42 21\nGCD 21"
+ },
+ {
+  "title": "Repeating schedule LCM",
+  "category": "Number lab",
+  "path": "projects/number_lab/repeating_schedule_lcm.py",
+  "sample": "6 8 10",
+  "expected": "120"
+ },
+ {
+  "title": "Collatz trace",
+  "category": "Number lab",
+  "path": "projects/number_lab/collatz_trace.py",
+  "sample": "27",
+  "expected": "27 82 41 124 62 31 94 47 142 71 214 107 322 161 484 242 121 364 182 91 274 137 412 206 103 310 155 466 233 700 350 175 526 263 790 395 1186 593 1780 890 445 1336 668 334 167 502 251 754 377 1132 566 283 850 425 1276 638 319 958 479 1438 719 2158 1079 3238 1619 4858 2429 7288 3644 1822 911 2734 1367 4102 2051 6154 3077 9232 4616 2308 1154 577 1732 866 433 1300 650 325 976 488 244 122 61 184 92 46 23 70 35 106 53 160 80 40 20 10 5 16 8 4 2 1"
+ },
+ {
+  "title": "Pascal triangle",
+  "category": "Number lab",
+  "path": "projects/number_lab/pascal_triangle.py",
+  "sample": "8",
+  "expected": "1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n1 6 15 20 15 6 1\n1 7 21 35 35 21 7 1"
+ },
+ {
+  "title": "Team combination counter",
+  "category": "Number lab",
+  "path": "projects/number_lab/team_combination_counter.py",
+  "sample": "12 4",
+  "expected": "495"
+ },
+ {
+  "title": "Perfect number detector",
+  "category": "Number lab",
+  "path": "projects/number_lab/perfect_number_detector.py",
+  "sample": "28",
+  "expected": "True"
+ },
+ {
+  "title": "Narcissistic number check",
+  "category": "Number lab",
+  "path": "projects/number_lab/narcissistic_number_check.py",
+  "sample": "153",
+  "expected": "True"
+ },
+ {
+  "title": "Digital root steps",
+  "category": "Number lab",
+  "path": "projects/number_lab/digital_root_steps.py",
+  "sample": "99999",
+  "expected": "45\n9\nRoot 9"
+ },
+ {
+  "title": "Roman numeral engraver",
+  "category": "Number lab",
+  "path": "projects/number_lab/roman_numeral_engraver.py",
+  "sample": "1994",
+  "expected": "MCMXCIV"
+ },
+ {
+  "title": "Base converter",
+  "category": "Number lab",
+  "path": "projects/number_lab/base_converter.py",
+  "sample": "255 16",
+  "expected": "FF"
+ },
+ {
+  "title": "Quadratic roots",
+  "category": "Number lab",
+  "path": "projects/number_lab/quadratic_roots.py",
+  "sample": "1 -5 6",
+  "expected": "(3+0j) (2+0j)"
+ },
+ {
+  "title": "Horner polynomial evaluator",
+  "category": "Number lab",
+  "path": "projects/number_lab/horner_polynomial_evaluator.py",
+  "sample": "3 1 -2 4",
+  "expected": "7"
+ },
+ {
+  "title": "Decimal fraction reducer",
+  "category": "Number lab",
+  "path": "projects/number_lab/decimal_fraction_reducer.py",
+  "sample": "0.375",
+  "expected": "3/8"
+ },
+ {
+  "title": "Fibonacci fast table",
+  "category": "Number lab",
+  "path": "projects/number_lab/fibonacci_fast_table.py",
+  "sample": "12",
+  "expected": "0 0\n1 1\n2 1\n3 2\n4 3\n5 5\n6 8\n7 13\n8 21\n9 34\n10 55\n11 89"
+ },
+ {
+  "title": "Integer partition count",
+  "category": "Number lab",
+  "path": "projects/number_lab/integer_partition_count.py",
+  "sample": "15",
+  "expected": "176"
+ },
+ {
+  "title": "Square root Newton steps",
+  "category": "Number lab",
+  "path": "projects/number_lab/square_root_newton_steps.py",
+  "sample": "73",
+  "expected": "37.0\n19.48648649\n11.61633617\n8.95029478\n8.55322536\n8.54400872\n8.54400375\n8.54400375\n8.54400375"
+ },
+ {
+  "title": "Chinese remainder clock search",
+  "category": "Number lab",
+  "path": "projects/number_lab/chinese_remainder_clock_search.py",
+  "sample": "3 2 5 4",
+  "expected": "14"
+ },
+ {
+  "title": "Happy number cycle",
+  "category": "Number lab",
+  "path": "projects/number_lab/happy_number_cycle.py",
+  "sample": "19",
+  "expected": "True"
+ },
+ {
+  "title": "Binomial fair coin probability",
+  "category": "Number lab",
+  "path": "projects/number_lab/binomial_fair_coin_probability.py",
+  "sample": "10 4",
+  "expected": "0.205078125"
+ },
+ {
+  "title": "Polar coordinates",
+  "category": "Number lab",
+  "path": "projects/number_lab/polar_coordinates.py",
+  "sample": "3 4",
+  "expected": "5.0 53.13"
+ },
+ {
+  "title": "Arithmetic progression repair",
+  "category": "Number lab",
+  "path": "projects/number_lab/arithmetic_progression_repair.py",
+  "sample": "2 4 8 10",
+  "expected": "[6]"
+ },
+ {
+  "title": "Catalan path count",
+  "category": "Number lab",
+  "path": "projects/number_lab/catalan_path_count.py",
+  "sample": "7",
+  "expected": "429"
+ },
+ {
+  "title": "Sorting race comparisons",
+  "category": "Algorithms",
+  "path": "projects/algorithms/sorting_race_comparisons.py",
+  "sample": "7 2 8 4 1",
+  "expected": "[1, 2, 4, 7, 8] Insertion 9 Selection 10"
+ },
+ {
+  "title": "Bubble swap frames",
+  "category": "Algorithms",
+  "path": "projects/algorithms/bubble_swap_frames.py",
+  "sample": "5 1 3 2",
+  "expected": "[1, 5, 3, 2]\n[1, 3, 5, 2]\n[1, 3, 2, 5]\n[1, 2, 3, 5]\nSorted [1, 2, 3, 5]"
+ },
+ {
+  "title": "Merge sort tree",
+  "category": "Algorithms",
+  "path": "projects/algorithms/merge_sort_tree.py",
+  "sample": "9 3 6 1",
+  "expected": "[3, 9]\n[1, 6]\n[1, 3, 6, 9]\n[1, 3, 6, 9]"
+ },
+ {
+  "title": "Quick partition demo",
+  "category": "Algorithms",
+  "path": "projects/algorithms/quick_partition_demo.py",
+  "sample": "4 8 1 5 2",
+  "expected": "[1, 2] [4] [8, 5]"
+ },
+ {
+  "title": "Counting sort histogram",
+  "category": "Algorithms",
+  "path": "projects/algorithms/counting_sort_histogram.py",
+  "sample": "4 2 1 2",
+  "expected": "1 █\n2 ██\n4 █"
+ },
+ {
+  "title": "Sliding window maximum sums",
+  "category": "Algorithms",
+  "path": "projects/algorithms/sliding_window_maximum_sums.py",
+  "sample": "3 2 4 6 1 8",
+  "expected": "(15, 2)"
+ },
+ {
+  "title": "Two sum indices",
+  "category": "Algorithms",
+  "path": "projects/algorithms/two_sum_indices.py",
+  "sample": "9 2 7 11 15",
+  "expected": "0 1"
+ },
+ {
+  "title": "Maximum subarray sum",
+  "category": "Algorithms",
+  "path": "projects/algorithms/maximum_subarray_sum.py",
+  "sample": "-2 1 -3 4 -1 2 1",
+  "expected": "6"
+ },
+ {
+  "title": "Increasing subsequence length",
+  "category": "Algorithms",
+  "path": "projects/algorithms/increasing_subsequence_length.py",
+  "sample": "3 4 1 5 2 6",
+  "expected": "4"
+ },
+ {
+  "title": "Rainwater trapped",
+  "category": "Algorithms",
+  "path": "projects/algorithms/rainwater_trapped.py",
+  "sample": "3 0 2 0 4",
+  "expected": "7"
+ },
+ {
+  "title": "Next warmer day",
+  "category": "Algorithms",
+  "path": "projects/algorithms/next_warmer_day.py",
+  "sample": "72 68 75 71",
+  "expected": "[2, 1, 0, 0]"
+ },
+ {
+  "title": "Bracket validator",
+  "category": "Algorithms",
+  "path": "projects/algorithms/bracket_validator.py",
+  "sample": "{[()]}",
+  "expected": "True"
+ },
+ {
+  "title": "Edit distance grid",
+  "category": "Algorithms",
+  "path": "projects/algorithms/edit_distance_grid.py",
+  "sample": "kitten/sitting",
+  "expected": "[1, 1, 2, 3, 4, 5, 6, 7]\n[2, 2, 1, 2, 3, 4, 5, 6]\n[3, 3, 2, 1, 2, 3, 4, 5]\n[4, 4, 3, 2, 1, 2, 3, 4]\n[5, 5, 4, 3, 2, 2, 3, 4]\n[6, 6, 5, 4, 3, 3, 2, 3]\n3"
+ },
+ {
+  "title": "Longest common substring",
+  "category": "Algorithms",
+  "path": "projects/algorithms/longest_common_substring.py",
+  "sample": "testing/nesting",
+  "expected": "Match(a=1, b=1, size=6)"
+ },
+ {
+  "title": "Coin change optimizer",
+  "category": "Algorithms",
+  "path": "projects/algorithms/coin_change_optimizer.py",
+  "sample": "17 1 5 8",
+  "expected": "3"
+ },
+ {
+  "title": "Knapsack value planner",
+  "category": "Algorithms",
+  "path": "projects/algorithms/knapsack_value_planner.py",
+  "sample": "6 0/2 5/3 7/4 10",
+  "expected": "15"
+ },
+ {
+  "title": "Shortest friendship chain",
+  "category": "Algorithms",
+  "path": "projects/algorithms/shortest_friendship_chain.py",
+  "sample": "AD AB BC CD AC",
+  "expected": "['A', 'C', 'D']"
+ },
+ {
+  "title": "Prerequisite order",
+  "category": "Algorithms",
+  "path": "projects/algorithms/prerequisite_order.py",
+  "sample": "AB AC BD CD",
+  "expected": "['A']\n['B', 'C']\n['D']"
+ },
+ {
+  "title": "Connected islands",
+  "category": "Algorithms",
+  "path": "projects/algorithms/connected_islands.py",
+  "sample": "AB BC DE FG GE",
+  "expected": "[['A', 'B', 'C'], ['D', 'E', 'F', 'G']]"
+ },
+ {
+  "title": "A star grid pathfinder",
+  "category": "Algorithms",
+  "path": "projects/algorithms/a_star_grid_pathfinder.py",
+  "sample": ".... / .##. / ...# / ....",
+  "expected": "[(0, 0), (1, 0), (2, 0), (2, 1), (2, 2), (3, 2), (3, 3)]"
+ },
+ {
+  "title": "Round robin CPU trace",
+  "category": "Algorithms",
+  "path": "projects/algorithms/round_robin_cpu_trace.py",
+  "sample": "2 5 3 1",
+  "expected": "0 2\n1 2\n2 1\n0 2\n1 1\n0 1"
+ },
+ {
+  "title": "LRU cache simulator",
+  "category": "Algorithms",
+  "path": "projects/algorithms/lru_cache_simulator.py",
+  "sample": "A B C A D B",
+  "expected": "A miss\nB miss\nC miss\nA hit\nD miss\nB miss"
+ },
+ {
+  "title": "Majority vote",
+  "category": "Algorithms",
+  "path": "projects/algorithms/majority_vote.py",
+  "sample": "2 1 2 3 2 2",
+  "expected": "2"
+ },
+ {
+  "title": "Interval merger",
+  "category": "Algorithms",
+  "path": "projects/algorithms/interval_merger.py",
+  "sample": "1 3/2 6/9 12",
+  "expected": "[[1, 6], [9, 12]]"
+ },
+ {
+  "title": "Tic tac toe minimax",
+  "category": "Games",
+  "path": "projects/games/tic_tac_toe_minimax.py",
+  "sample": "XX.OO....",
+  "expected": "Outcome and best X index (1, 2)"
+ },
+ {
+  "title": "Sudoku solver",
+  "category": "Games",
+  "path": "projects/games/sudoku_solver.py",
+  "sample": "1..4/.41./.14./4..1",
+  "expected": "1234\n3412\n2143\n4321"
+ },
+ {
+  "title": "Wordle clue scorer",
+  "category": "Games",
+  "path": "projects/games/wordle_clue_scorer.py",
+  "sample": "apple/alley",
+  "expected": "GY-Y-"
+ },
+ {
+  "title": "Hangman board",
+  "category": "Games",
+  "path": "projects/games/hangman_board.py",
+  "sample": "python/ptyzx",
+  "expected": "p y t _ _ _ 4"
+ },
+ {
+  "title": "Nim winning move",
+  "category": "Games",
+  "path": "projects/games/nim_winning_move.py",
+  "sample": "3 4 6",
+  "expected": "[(0, 1)]"
+ },
+ {
+  "title": "Maze generator and solution",
+  "category": "Games",
+  "path": "projects/games/maze_generator_and_solution.py",
+  "sample": "7",
+  "expected": "###############\n#***#.....#...#\n###*#.###.###.#\n#.#*#...#.....#\n#.#*#.#.#######\n#.#*#.#.......#\n#.#*#.#######.#\n#.#*#.#...#***#\n#.#*#.#.###*#*#\n#.#*#...#***#*#\n#.#*#.###*###*#\n#.#*#.#***#.#*#\n#.#*###*###.#*#\n#..*****#....*#\n###############"
+ },
+ {
+  "title": "Minesweeper clues",
+  "category": "Games",
+  "path": "projects/games/minesweeper_clues.py",
+  "sample": "*../..*/...",
+  "expected": "*21\n12*\n011"
+ },
+ {
+  "title": "2048 left swipe",
+  "category": "Games",
+  "path": "projects/games/2048_left_swipe.py",
+  "sample": "2 2 4 4",
+  "expected": "[4, 8, 0, 0]"
+ },
+ {
+  "title": "Blackjack hand",
+  "category": "Games",
+  "path": "projects/games/blackjack_hand.py",
+  "sample": "A 8 A",
+  "expected": "20 In play"
+ },
+ {
+  "title": "Snakes and ladders replay",
+  "category": "Games",
+  "path": "projects/games/snakes_and_ladders_replay.py",
+  "sample": "3 4 2 6 5",
+  "expected": "14\n7\n9\n15\n20"
+ },
+ {
+  "title": "Mastermind pegs",
+  "category": "Games",
+  "path": "projects/games/mastermind_pegs.py",
+  "sample": "1123/1211",
+  "expected": "1 exact 2 misplaced"
+ },
+ {
+  "title": "Chess knight destinations",
+  "category": "Games",
+  "path": "projects/games/chess_knight_destinations.py",
+  "sample": "d4",
+  "expected": "['b3', 'b5', 'c2', 'c6', 'e2', 'e6', 'f3', 'f5']"
+ },
+ {
+  "title": "Bowling frame scorer",
+  "category": "Games",
+  "path": "projects/games/bowling_frame_scorer.py",
+  "sample": "10 7 3 9 0 10 0 8 8 2 0 6 10 10 10 8 1",
+  "expected": "167"
+ },
+ {
+  "title": "Darts checkout pairs",
+  "category": "Games",
+  "path": "projects/games/darts_checkout_pairs.py",
+  "sample": "60",
+  "expected": "[(10, 50), (20, 40), (22, 38), (24, 36), (26, 34), (28, 32), (30, 30), (32, 28), (34, 26), (36, 24), (38, 22), (40, 20), (42, 18), (48, 12), (50, 10), (54, 6)]"
+ },
+ {
+  "title": "Bingo row checker",
+  "category": "Games",
+  "path": "projects/games/bingo_row_checker.py",
+  "sample": "1 2 3 4 5 2 4 5",
+  "expected": "['1', 'X', '3', 'X', 'X']"
+ },
+ {
+  "title": "Lights out switches",
+  "category": "Games",
+  "path": "projects/games/lights_out_switches.py",
+  "sample": "0 2 4",
+  "expected": "[0, 1, 0, 1, 0]"
+ },
+ {
+  "title": "Tower of Hanoi guide",
+  "category": "Games",
+  "path": "projects/games/tower_of_hanoi_guide.py",
+  "sample": "3",
+  "expected": "A → C\nA → B\nC → B\nA → C\nB → A\nB → C\nA → C"
+ },
+ {
+  "title": "Connect four board",
+  "category": "Games",
+  "path": "projects/games/connect_four_board.py",
+  "sample": "1 2 1 3 1 4 1",
+  "expected": ". . . . . . .\n. . . . . . .\nX . . . . . .\nX . . . . . .\nX . . . . . .\nX O O O . . ."
+ },
+ {
+  "title": "Dungeon treasure walk",
+  "category": "Games",
+  "path": "projects/games/dungeon_treasure_walk.py",
+  "sample": "RRUUL",
+  "expected": "1 0 Walk\n2 0 Walk\n2 1 Walk\n2 2 Treasure\n1 2 Walk"
+ },
+ {
+  "title": "Memory pairs",
+  "category": "Games",
+  "path": "projects/games/memory_pairs.py",
+  "sample": "A B A A C C",
+  "expected": "2"
+ },
+ {
+  "title": "Dice poker hand",
+  "category": "Games",
+  "path": "projects/games/dice_poker_hand.py",
+  "sample": "3 3 3 2 2",
+  "expected": "Full house"
+ },
+ {
+  "title": "Typing speed and accuracy",
+  "category": "Games",
+  "path": "projects/games/typing_speed_and_accuracy.py",
+  "sample": "60/python code",
+  "expected": "WPM 2.2 Match 1.0"
+ },
+ {
+  "title": "Word chain referee",
+  "category": "Games",
+  "path": "projects/games/word_chain_referee.py",
+  "sample": "cat tiger rabbit tap",
+  "expected": "Valid"
+ },
+ {
+  "title": "Josephus elimination",
+  "category": "Games",
+  "path": "projects/games/josephus_elimination.py",
+  "sample": "9 3",
+  "expected": "3\n6\n9\n4\n8\n5\n2\n7\n1"
+ },
+ {
+  "title": "Conway life frames",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/conway_life_frames.py",
+  "sample": "4",
+  "expected": "........\n..█.....\n...█....\n.███....\n........\n........\n........\n........\n\n........\n........\n.█.█....\n..██....\n..█.....\n........\n........\n........\n\n........\n........\n...█....\n.█.█....\n..██....\n........\n........\n........\n\n........\n........\n..█.....\n...██...\n..██....\n........\n........\n........"
+ },
+ {
+  "title": "Fractal explorer",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/fractal_explorer.py",
+  "sample": "25",
+  "expected": "......::.....                 \n                            ........:---@.....              \n                         ..........::+@=:......             \n                       ...........:=@@@@@:.......           \n                     ..........:::-=@@@@=::.......          \n                   .........:#*==@#@@@@@@@@@---=...         \n                 ..........:-+@@@@@@@@@@@@@@@@@-...         \n             ............::@@@@@@@@@@@@@@@@@@@%-:...        \n        ........=-::--::::-%@@@@@@@@@@@@@@@@@@@@=:...       \n     ..........:-=@**@*+--=@@@@@@@@@@@@@@@@@@@@@-....       \n    ..........:-@#@@@@@@@*@@@@@@@@@@@@@@@@@@@@@@-....       \n   ........::-*#%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@.....       \n  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@-:.....       \n   ........::-*#%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@.....       \n    ..........:-@#@@@@@@@*@@@@@@@@@@@@@@@@@@@@@@-....       \n     ..........:-=@**@*+--=@@@@@@@@@@@@@@@@@@@@@-....       \n        ........=-::--::::-%@@@@@@@@@@@@@@@@@@@@=:...       \n             ............::@@@@@@@@@@@@@@@@@@@%-:...        \n                 ..........:-+@@@@@@@@@@@@@@@@@-...         \n                   .........:#*==@#@@@@@@@@@---=...         \n                     ..........:::-=@@@@=::.......          \n                       ...........:=@@@@@:.......           \n                         ..........::+@=:......             \n                            ........:---@.....              \n                              ......::....."
+ },
+ {
+  "title": "Sierpinski triangle",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/sierpinski_triangle.py",
+  "sample": "16",
+  "expected": "* \n               * * \n              *   * \n             * * * * \n            *       * \n           * *     * * \n          *   *   *   * \n         * * * * * * * * \n        *               * \n       * *             * * \n      *   *           *   * \n     * * * *         * * * * \n    *       *       *       * \n   * *     * *     * *     * * \n  *   *   *   *   *   *   *   * \n * * * * * * * * * * * * * * * *"
+ },
+ {
+  "title": "Rule cellular automaton",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/rule_cellular_automaton.py",
+  "sample": "90",
+  "expected": "█                         \n                        █ █                        \n                       █   █                       \n                      █ █ █ █                      \n                     █       █                     \n                    █ █     █ █                    \n                   █   █   █   █                   \n                  █ █ █ █ █ █ █ █                  \n                 █               █                 \n                █ █             █ █                \n               █   █           █   █               \n              █ █ █ █         █ █ █ █              \n             █       █       █       █             \n            █ █     █ █     █ █     █ █            \n           █   █   █   █   █   █   █   █           \n          █ █ █ █ █ █ █ █ █ █ █ █ █ █ █ █          \n         █                               █         \n        █ █                             █ █        \n       █   █                           █   █       \n      █ █ █ █                         █ █ █ █      \n     █       █                       █       █     \n    █ █     █ █                     █ █     █ █    \n   █   █   █   █                   █   █   █   █   \n  █ █ █ █ █ █ █ █                 █ █ █ █ █ █ █ █"
+ },
+ {
+  "title": "Pixel art editor",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/pixel_art_editor.py",
+  "sample": "..RR../.RRRR./RRRRRR/.RRRR./..RR..",
+  "expected": "⬛⬛🟥🟥⬛⬛\n⬛🟥🟥🟥🟥⬛\n🟥🟥🟥🟥🟥🟥\n⬛🟥🟥🟥🟥⬛\n⬛⬛🟥🟥⬛⬛"
+ },
+ {
+  "title": "Diamond stencil",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/diamond_stencil.py",
+  "sample": "6",
+  "expected": "*\n    ***\n   *****\n  *******\n *********\n***********\n *********\n  *******\n   *****\n    ***\n     *"
+ },
+ {
+  "title": "Spiral number tiles",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/spiral_number_tiles.py",
+  "sample": "5",
+  "expected": "1   2   3   4   5\n 16  17  18  19   6\n 15  24  25  20   7\n 14  23  22  21   8\n 13  12  11  10   9"
+ },
+ {
+  "title": "Circle rasterizer",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/circle_rasterizer.py",
+  "sample": "9",
+  "expected": "##############            \n        ######          ######        \n      ####                  ####      \n    ##                          ##    \n  ####                          ####  \n  ##                              ##  \n####                              ####\n##                                  ##\n##                                  ##\n##                                  ##\n##                                  ##\n##                                  ##\n####                              ####\n  ##                              ##  \n  ####                          ####  \n    ##                          ##    \n      ####                  ####      \n        ######          ######        \n            ##############"
+ },
+ {
+  "title": "Checkerboard textile",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/checkerboard_textile.py",
+  "sample": "8 6",
+  "expected": "██░░██░░██░░██░░\n░░██░░██░░██░░██\n██░░██░░██░░██░░\n░░██░░██░░██░░██\n██░░██░░██░░██░░\n░░██░░██░░██░░██"
+ },
+ {
+  "title": "Hex rainbow palette",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/hex_rainbow_palette.py",
+  "sample": "8",
+  "expected": "#ff4040\n#ffcf40\n#9fff40\n#40ff70\n#40ffff\n#4070ff\n#9f40ff\n#ff40cf"
+ },
+ {
+  "title": "Wave plotter",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/wave_plotter.py",
+  "sample": "3",
+  "expected": "***                 ***                 ***              \n                                                             \n   *   *               *   *               *   *             \n                                                             \n  *     *             *     *             *     *            \n                                                             \n *       *           *       *           *       *           \n                                                             \n                                                             \n*         *         *         *         *         *         *\n                                                             \n                                                             \n           *       *           *       *           *       * \n                                                             \n            *     *             *     *             *     *  \n                                                             \n             *   *               *   *               *   *   \n                                                             \n              ***                 ***                 ***"
+ },
+ {
+  "title": "Mirror tapestry",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/mirror_tapestry.py",
+  "sample": "abc",
+  "expected": "aa\nabba\nabccba"
+ },
+ {
+  "title": "Virtual piano frequencies",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/virtual_piano_frequencies.py",
+  "sample": "60 64 67 72",
+  "expected": "60 261.63 Hz\n64 329.63 Hz\n67 392.0 Hz\n72 523.25 Hz"
+ },
+ {
+  "title": "Euclidean drum pattern",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/euclidean_drum_pattern.py",
+  "sample": "5 13",
+  "expected": "X--X--X-X--X-"
+ },
+ {
+  "title": "Seeded night skyline",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/seeded_night_skyline.py",
+  "sample": "9",
+  "expected": "▣   ▣     ▣   \n            ▣                   ▣   ▣     ▣   \n  ▣         ▣         ▣       ▣ ▣   ▣     ▣   \n  ▣         ▣     ▣   ▣     ▣ ▣ ▣   ▣     ▣   \n▣ ▣         ▣     ▣ ▣ ▣     ▣ ▣ ▣   ▣     ▣ ▣ \n▣ ▣         ▣     ▣ ▣ ▣     ▣ ▣ ▣   ▣ ▣   ▣ ▣ \n▣ ▣ ▣       ▣   ▣ ▣ ▣ ▣   ▣ ▣ ▣ ▣   ▣ ▣   ▣ ▣ \n▣ ▣ ▣ ▣     ▣   ▣ ▣ ▣ ▣   ▣ ▣ ▣ ▣   ▣ ▣   ▣ ▣ \n▣ ▣ ▣ ▣     ▣   ▣ ▣ ▣ ▣   ▣ ▣ ▣ ▣   ▣ ▣   ▣ ▣ \n▣ ▣ ▣ ▣ ▣ ▣ ▣   ▣ ▣ ▣ ▣   ▣ ▣ ▣ ▣   ▣ ▣ ▣ ▣ ▣ \n▣ ▣ ▣ ▣ ▣ ▣ ▣   ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣   ▣ ▣ ▣ ▣ ▣ \n▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣ ▣"
+ },
+ {
+  "title": "Random walker canvas",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/random_walker_canvas.py",
+  "sample": "42",
+  "expected": "....*...*.*.*.......\n.....*.*.*.*........\n......*.*...........\n.......*............\n........*...........\n.........*..........\n........*...........\n.........*..........\n..........*.........\n.........*..........\n..........*.........\n...*................\n..*.*...............\n.*..................\n*.*.................\n.*.*.......*.*......\n*.*.........*.*.....\n...*.......*.*.*....\n....*.*.*.*.*.*.....\n.....*.*.*.*.*......"
+ },
+ {
+  "title": "Rose curve pixels",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/rose_curve_pixels.py",
+  "sample": "5",
+  "expected": "**              \n                        * **             \n                       **  *             \n                       *   *             \n                      **  **             \n                      *   *              \n     **               *   *              \n    ******           *    *              \n     *   **          *   **              \n     *     **        *   *               \n      *     **       *   *               \n       *     **      *  *                \n        **    **    *  **                \n         **    **   *  *                 \n           **    *  *  *                 \n            ***  ** * *                  \n              *** *****   ************   \n                ***********          *** \n                   ****                * \n                ***********          *** \n              *** ****    ************   \n            **    * * *                  \n          ***   **  * **                 \n         **    **   *  *                 \n        **     *    *   *                \n      **     **     **  *                \n      *     **       *  **               \n     **    **        *   *               \n    **   **          *   **              \n    ******           **   *              \n     **               *   *              \n                      *   *              \n                      **   *             \n                       *   *             \n                       **  *             \n                        * **             \n                         **"
+ },
+ {
+  "title": "Koch instruction expander",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/koch_instruction_expander.py",
+  "sample": "2",
+  "expected": "F+F--F+F+F+F--F+F--F+F--F+F+F+F--F+F"
+ },
+ {
+  "title": "Sandpile stabilizer",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/sandpile_stabilizer.py",
+  "sample": "60",
+  "expected": "░▒░    \n   ▒▒▒▒▒   \n  ░▒▒░▒▒░  \n  ▒▒░ ░▒▒  \n  ░▒▒░▒▒░  \n   ▒▒▒▒▒   \n    ░▒░"
+ },
+ {
+  "title": "Message banner",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/message_banner.py",
+  "sample": "HELLO",
+  "expected": "+-------+\n| HELLO |\n+-------+"
+ },
+ {
+  "title": "Lissajous canvas",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/lissajous_canvas.py",
+  "sample": "3 4",
+  "expected": "oooooooo                    ooooooo   \n ooo      oooo             oooo      ooo \n o           oooo       ooo            o \no               ooo   ooo               o\no                 ooooo                 o\no                  oooo                 o\no                oo   oo                o\noo             oo       oo             oo\n o           ooo         ooo           o \n oo         oo             oo         oo \n  oo       o                ooo      oo  \n   oo    oo                   oo     o   \n    oo  oo                      oo  o    \n     ooo                         ooo     \n     ooo                         ooo     \n   oo   oo                     oo   oo   \n  oo     ooo                 ooo     oo  \n oo         oooo         oooo         oo \noo             ooooooooooo             oo"
+ },
+ {
+  "title": "Music chord inversions",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/music_chord_inversions.py",
+  "sample": "60 64 67",
+  "expected": "[60, 64, 67]\n[64, 67, 72]\n[67, 72, 76]"
+ },
+ {
+  "title": "Monogram identicon",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/monogram_identicon.py",
+  "sample": "Shanmukh",
+  "expected": "███░███\n░░███░░\n█░███░█\n█░░░░░█\n░██░██░\n░█░█░█░\n░█████░"
+ },
+ {
+  "title": "Nested square illusion",
+  "category": "Creative coding",
+  "path": "projects/creative_coding/nested_square_illusion.py",
+  "sample": "8",
+  "expected": "░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░\n░░██████████████████████████████░░\n░░██░░░░░░░░░░░░░░░░░░░░░░░░░░██░░\n░░██░░██████████████████████░░██░░\n░░██░░██░░░░░░░░░░░░░░░░░░██░░██░░\n░░██░░██░░██████████████░░██░░██░░\n░░██░░██░░██░░░░░░░░░░██░░██░░██░░\n░░██░░██░░██░░██████░░██░░██░░██░░\n░░██░░██░░██░░██░░██░░██░░██░░██░░\n░░██░░██░░██░░██████░░██░░██░░██░░\n░░██░░██░░██░░░░░░░░░░██░░██░░██░░\n░░██░░██░░██████████████░░██░░██░░\n░░██░░██░░░░░░░░░░░░░░░░░░██░░██░░\n░░██░░██████████████████████░░██░░\n░░██░░░░░░░░░░░░░░░░░░░░░░░░░░██░░\n░░██████████████████████████████░░\n░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░"
+ },
+ {
+  "title": "Five number summary",
+  "category": "Data science",
+  "path": "projects/data_science/five_number_summary.py",
+  "sample": "1 4 5 7 9 11",
+  "expected": "1 [4.25, 6.0, 8.5] 11"
+ },
+ {
+  "title": "Z score normalizer",
+  "category": "Data science",
+  "path": "projects/data_science/z_score_normalizer.py",
+  "sample": "1 2 3 9",
+  "expected": "[-0.884, -0.562, -0.241, 1.687]"
+ },
+ {
+  "title": "Outlier fence",
+  "category": "Data science",
+  "path": "projects/data_science/outlier_fence.py",
+  "sample": "1 2 3 4 5 6 90",
+  "expected": "[90.0]"
+ },
+ {
+  "title": "Bar chart printer",
+  "category": "Data science",
+  "path": "projects/data_science/bar_chart_printer.py",
+  "sample": "1 9 4 6 3",
+  "expected": "1 ███\n   9 █████████████████████████\n   4 ███████████\n   6 █████████████████\n   3 ████████"
+ },
+ {
+  "title": "Sparkline generator",
+  "category": "Data science",
+  "path": "projects/data_science/sparkline_generator.py",
+  "sample": "3 4 6 2 8 4",
+  "expected": "▂▃▅▁█▃"
+ },
+ {
+  "title": "Moving average trend",
+  "category": "Data science",
+  "path": "projects/data_science/moving_average_trend.py",
+  "sample": "12 14 15 9 13",
+  "expected": "[13.67, 12.67, 12.33]"
+ },
+ {
+  "title": "Exponential smoother",
+  "category": "Data science",
+  "path": "projects/data_science/exponential_smoother.py",
+  "sample": "100 110 150 90",
+  "expected": "100.0\n103.0\n117.1\n108.97"
+ },
+ {
+  "title": "Pearson correlation",
+  "category": "Data science",
+  "path": "projects/data_science/pearson_correlation.py",
+  "sample": "1 2 3 4/4 6 7 10",
+  "expected": "0.9812"
+ },
+ {
+  "title": "Weighted mean score",
+  "category": "Data science",
+  "path": "projects/data_science/weighted_mean_score.py",
+  "sample": "80 90 75/2 3 5",
+  "expected": "80.5"
+ },
+ {
+  "title": "Running variance",
+  "category": "Data science",
+  "path": "projects/data_science/running_variance.py",
+  "sample": "2 6 7 9",
+  "expected": "1 0.0\n2 4.0\n3 4.667\n4 6.5"
+ },
+ {
+  "title": "Frequency table",
+  "category": "Data science",
+  "path": "projects/data_science/frequency_table.py",
+  "sample": "cat dog dog cat cat",
+  "expected": "cat 3 60.0%\ndog 2 40.0%"
+ },
+ {
+  "title": "Pareto cumulative shares",
+  "category": "Data science",
+  "path": "projects/data_science/pareto_cumulative_shares.py",
+  "sample": "20 3 5 60 2",
+  "expected": "[0.667, 0.889, 0.944, 0.978, 1.0]"
+ },
+ {
+  "title": "Rank with ties",
+  "category": "Data science",
+  "path": "projects/data_science/rank_with_ties.py",
+  "sample": "55 90 55 40",
+  "expected": "[2, 1, 2, 4]"
+ },
+ {
+  "title": "Median gap filler",
+  "category": "Data science",
+  "path": "projects/data_science/median_gap_filler.py",
+  "sample": "4 NA 6 NA 9",
+  "expected": "[4.0, 6.0, 6.0, 6.0, 9.0]"
+ },
+ {
+  "title": "Column totals",
+  "category": "Data science",
+  "path": "projects/data_science/column_totals.py",
+  "sample": "2 1 4/3 5 6",
+  "expected": "[5, 6, 10]"
+ },
+ {
+  "title": "Scatter plot",
+  "category": "Data science",
+  "path": "projects/data_science/scatter_plot.py",
+  "sample": "1 2/2 4/3 3/5 6",
+  "expected": "..........\n..........\n..........\n.....●....\n..........\n..●.......\n...●......\n.●........\n..........\n.........."
+ },
+ {
+  "title": "Min max scaling",
+  "category": "Data science",
+  "path": "projects/data_science/min_max_scaling.py",
+  "sample": "10 18 24",
+  "expected": "[0.0, 0.571, 1.0]"
+ },
+ {
+  "title": "Decade histogram",
+  "category": "Data science",
+  "path": "projects/data_science/decade_histogram.py",
+  "sample": "12 14 35 27 37",
+  "expected": "[(10, 2), (20, 1), (30, 2)]"
+ },
+ {
+  "title": "Change point finder",
+  "category": "Data science",
+  "path": "projects/data_science/change_point_finder.py",
+  "sample": "2 3 4 50 49",
+  "expected": "3"
+ },
+ {
+  "title": "Sample bootstrap mean range",
+  "category": "Data science",
+  "path": "projects/data_science/sample_bootstrap_mean_range.py",
+  "sample": "1 4 8 9",
+  "expected": "2.5 8.75"
+ },
+ {
+  "title": "Contingency table",
+  "category": "Data science",
+  "path": "projects/data_science/contingency_table.py",
+  "sample": "AX AX BY AY BX",
+  "expected": "A {'X': 2, 'Y': 1}\nB {'Y': 1, 'X': 1}"
+ },
+ {
+  "title": "Longest positive streak",
+  "category": "Data science",
+  "path": "projects/data_science/longest_positive_streak.py",
+  "sample": "1 1 0 1 1 1",
+  "expected": "3"
+ },
+ {
+  "title": "Gini inequality index",
+  "category": "Data science",
+  "path": "projects/data_science/gini_inequality_index.py",
+  "sample": "1 2 4 10",
+  "expected": "0.4265"
+ },
+ {
+  "title": "Lag one correlation",
+  "category": "Data science",
+  "path": "projects/data_science/lag_one_correlation.py",
+  "sample": "4 2 4 2 5 1",
+  "expected": "-0.975"
+ },
+ {
+  "title": "Linear regression line",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/linear_regression_line.py",
+  "sample": "1 2 3 4/3 6 7 9",
+  "expected": "1.9 1.5"
+ },
+ {
+  "title": "One dimensional K means",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/one_dimensional_k_means.py",
+  "sample": "1 2 3 20 21 24",
+  "expected": "{2: [1, 2, 3], 21.666666666666668: [20, 21, 24]}"
+ },
+ {
+  "title": "Nearest neighbour vote",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/nearest_neighbour_vote.py",
+  "sample": "6 1 2 3 8 9 12",
+  "expected": "B"
+ },
+ {
+  "title": "Stable softmax",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/stable_softmax.py",
+  "sample": "1001 1002 1003",
+  "expected": "[0.09, 0.2447, 0.6652]"
+ },
+ {
+  "title": "Activation comparison",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/activation_comparison.py",
+  "sample": "-2 0 2",
+  "expected": "-2.0 0 -0.964 0.119\n0.0 0 0.0 0.5\n2.0 2.0 0.964 0.881"
+ },
+ {
+  "title": "XOR neural network trace",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/xor_neural_network_trace.py",
+  "sample": "1 0",
+  "expected": "Hidden [1.0, 0] Output 1.0"
+ },
+ {
+  "title": "Gradient descent minimum",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/gradient_descent_minimum.py",
+  "sample": "9 0.1",
+  "expected": "0 7.8\n1 6.84\n2 6.072\n3 5.4576\n4 4.9661\n5 4.5729\n6 4.2583\n7 4.0066\n8 3.8053\n9 3.6442\n10 3.5154\n11 3.4123"
+ },
+ {
+  "title": "Cosine vector match",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/cosine_vector_match.py",
+  "sample": "1 1 0/1 2 3",
+  "expected": "0.5669"
+ },
+ {
+  "title": "Jaccard text similarity",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/jaccard_text_similarity.py",
+  "sample": "green tea/green tea cake",
+  "expected": "0.6666666666666666"
+ },
+ {
+  "title": "Binary confusion matrix",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/binary_confusion_matrix.py",
+  "sample": "111000/101010",
+  "expected": "{'11': 2, '10': 1, '00': 2, '01': 1}"
+ },
+ {
+  "title": "Precision recall F1",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/precision_recall_f1.py",
+  "sample": "8 2 4",
+  "expected": "0.8 0.667 0.727"
+ },
+ {
+  "title": "Prediction RMSE",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/prediction_rmse.py",
+  "sample": "10 11 12/9 12 15",
+  "expected": "1.915"
+ },
+ {
+  "title": "One hot encoder",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/one_hot_encoder.py",
+  "sample": "red blue red green",
+  "expected": "['blue', 'green', 'red']\n[0, 0, 1]\n[1, 0, 0]\n[0, 0, 1]\n[0, 1, 0]"
+ },
+ {
+  "title": "Train test split",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/train_test_split.py",
+  "sample": "A B C D E F G H",
+  "expected": "Train ['G', 'H', 'C', 'E', 'A', 'D'] Test ['B', 'F']"
+ },
+ {
+  "title": "Three fold validator",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/three_fold_validator.py",
+  "sample": "A B C D E F",
+  "expected": "Hold out ['A', 'D']\nHold out ['B', 'E']\nHold out ['C', 'F']"
+ },
+ {
+  "title": "Tiny sentiment lexicon",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/tiny_sentiment_lexicon.py",
+  "sample": "great good bad",
+  "expected": "1 positive"
+ },
+ {
+  "title": "Intent router",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/intent_router.py",
+  "sample": "I need a refund",
+  "expected": "billing"
+ },
+ {
+  "title": "Markov next word table",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/markov_next_word_table.py",
+  "sample": "red bird red fox red bird",
+  "expected": "bird [('red', 1)]\nfox [('red', 1)]\nred [('bird', 2)]"
+ },
+ {
+  "title": "Decision tree impurity",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/decision_tree_impurity.py",
+  "sample": "4 6 2",
+  "expected": "0.6111"
+ },
+ {
+  "title": "Brier calibration score",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/brier_calibration_score.py",
+  "sample": "0.9 0.5 0.8",
+  "expected": "0.1"
+ },
+ {
+  "title": "Nearest FAQ retrieval",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/nearest_faq_retrieval.py",
+  "sample": "where to pay",
+  "expected": "how to pay"
+ },
+ {
+  "title": "Bayesian update",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/bayesian_update.py",
+  "sample": "0.1 0.8 0.2",
+  "expected": "0.3077"
+ },
+ {
+  "title": "Text chunk windows",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/text_chunk_windows.py",
+  "sample": "1 2 3 4 5 6 7 8",
+  "expected": "[[1, 2, 3, 4], [4, 5, 6, 7], [7, 8]]"
+ },
+ {
+  "title": "Feature covariance matrix",
+  "category": "Machine learning",
+  "path": "projects/machine_learning/feature_covariance_matrix.py",
+  "sample": "2 3 4/7 6 9",
+  "expected": "[1.0, 1.0]\n[1.0, 2.333]"
+ },
+ {
+  "title": "Tip estimator",
+  "category": "Money",
+  "path": "projects/money/tip_estimator.py",
+  "sample": "840 12",
+  "expected": "940.8"
+ },
+ {
+  "title": "Fair bill cents",
+  "category": "Money",
+  "path": "projects/money/fair_bill_cents.py",
+  "sample": "1001 3",
+  "expected": "[334, 334, 333]"
+ },
+ {
+  "title": "Loan monthly instalment",
+  "category": "Money",
+  "path": "projects/money/loan_monthly_instalment.py",
+  "sample": "100000 8 36",
+  "expected": "3133.64"
+ },
+ {
+  "title": "Compound growth",
+  "category": "Money",
+  "path": "projects/money/compound_growth.py",
+  "sample": "5000 7 10",
+  "expected": "9835.76"
+ },
+ {
+  "title": "Expense dashboard",
+  "category": "Money",
+  "path": "projects/money/expense_dashboard.py",
+  "sample": "30000 5000 12000 1000",
+  "expected": "Spent 18000 Remaining 12000 Savings 40.0%"
+ },
+ {
+  "title": "Stock portfolio tracker",
+  "category": "Money",
+  "path": "projects/money/stock_portfolio_tracker.py",
+  "sample": "5 100 110/3 80 74",
+  "expected": "772 32 4.32%"
+ },
+ {
+  "title": "Inclusive GST breakdown",
+  "category": "Money",
+  "path": "projects/money/inclusive_gst_breakdown.py",
+  "sample": "1180 18",
+  "expected": "1000.0 180.0"
+ },
+ {
+  "title": "Stacked discount receipt",
+  "category": "Money",
+  "path": "projects/money/stacked_discount_receipt.py",
+  "sample": "1000 20 10",
+  "expected": "800.0\n720.0"
+ },
+ {
+  "title": "Break even units",
+  "category": "Money",
+  "path": "projects/money/break_even_units.py",
+  "sample": "4000 150 70",
+  "expected": "50"
+ },
+ {
+  "title": "Savings goal months",
+  "category": "Money",
+  "path": "projects/money/savings_goal_months.py",
+  "sample": "24000 3500",
+  "expected": "7"
+ },
+ {
+  "title": "Inflation adjusted buying power",
+  "category": "Money",
+  "path": "projects/money/inflation_adjusted_buying_power.py",
+  "sample": "10000 6 5",
+  "expected": "7472.58"
+ },
+ {
+  "title": "Margin versus markup",
+  "category": "Money",
+  "path": "projects/money/margin_versus_markup.py",
+  "sample": "80 100",
+  "expected": "Margin 20.00% • Markup 25.00%"
+ },
+ {
+  "title": "Net present value",
+  "category": "Money",
+  "path": "projects/money/net_present_value.py",
+  "sample": "8 -1000 600 700",
+  "expected": "155.69"
+ },
+ {
+  "title": "Subscription annual comparison",
+  "category": "Money",
+  "path": "projects/money/subscription_annual_comparison.py",
+  "sample": "299 2599",
+  "expected": "Annual plan saves 989.00"
+ },
+ {
+  "title": "Electricity slab bill",
+  "category": "Money",
+  "path": "projects/money/electricity_slab_bill.py",
+  "sample": "245",
+  "expected": "1160.0"
+ },
+ {
+  "title": "Cash flow minimum buffer",
+  "category": "Money",
+  "path": "projects/money/cash_flow_minimum_buffer.py",
+  "sample": "-30 -20 80 -40",
+  "expected": "50"
+ },
+ {
+  "title": "Freelancer quote",
+  "category": "Money",
+  "path": "projects/money/freelancer_quote.py",
+  "sample": "18 600 15",
+  "expected": "12420.0"
+ },
+ {
+  "title": "Currency exchange spread",
+  "category": "Money",
+  "path": "projects/money/currency_exchange_spread.py",
+  "sample": "500 83 81",
+  "expected": "Received 40500.0 Spread cost 1000.0"
+ },
+ {
+  "title": "Amortization trace",
+  "category": "Money",
+  "path": "projects/money/amortization_trace.py",
+  "sample": "1200 12 220",
+  "expected": "1 992.0\n2 781.92\n3 569.74\n4 355.44\n5 138.99\n6 0"
+ },
+ {
+  "title": "Startup runway",
+  "category": "Money",
+  "path": "projects/money/startup_runway.py",
+  "sample": "120000 17000",
+  "expected": "7 full months • 1000.00 remaining"
+ },
+ {
+  "title": "Cost per million tokens",
+  "category": "Money",
+  "path": "projects/money/cost_per_million_tokens.py",
+  "sample": "2000 500 3 10",
+  "expected": "0.011"
+ },
+ {
+  "title": "Recurring deposit projection",
+  "category": "Money",
+  "path": "projects/money/recurring_deposit_projection.py",
+  "sample": "1000 6 24",
+  "expected": "25431.96"
+ },
+ {
+  "title": "Budget envelope allocator",
+  "category": "Money",
+  "path": "projects/money/budget_envelope_allocator.py",
+  "sample": "25000",
+  "expected": "{'needs': 12500.0, 'wants': 7500.0, 'savings': 5000.0}"
+ },
+ {
+  "title": "Maximum drawdown",
+  "category": "Money",
+  "path": "projects/money/maximum_drawdown.py",
+  "sample": "100 125 80 130",
+  "expected": "36.00%"
+ },
+ {
+  "title": "Projectile flight",
+  "category": "Science",
+  "path": "projects/science/projectile_flight.py",
+  "sample": "25 45",
+  "expected": "Time 3.604 Range 63.71"
+ },
+ {
+  "title": "Free fall from metres",
+  "category": "Science",
+  "path": "projects/science/free_fall_from_metres.py",
+  "sample": "100",
+  "expected": "4.52 seconds 44.29 m/s"
+ },
+ {
+  "title": "Spring oscillator period",
+  "category": "Science",
+  "path": "projects/science/spring_oscillator_period.py",
+  "sample": "2 18",
+  "expected": "2.0944"
+ },
+ {
+  "title": "Pendulum small angle period",
+  "category": "Science",
+  "path": "projects/science/pendulum_small_angle_period.py",
+  "sample": "1.5",
+  "expected": "2.4569"
+ },
+ {
+  "title": "Ohm circuit current and watts",
+  "category": "Science",
+  "path": "projects/science/ohm_circuit_current_and_watts.py",
+  "sample": "12 6",
+  "expected": "2.00 A 24.00 W"
+ },
+ {
+  "title": "Parallel resistors",
+  "category": "Science",
+  "path": "projects/science/parallel_resistors.py",
+  "sample": "120 220 470",
+  "expected": "66.638"
+ },
+ {
+  "title": "Thin lens image",
+  "category": "Science",
+  "path": "projects/science/thin_lens_image.py",
+  "sample": "10 30",
+  "expected": "15.0"
+ },
+ {
+  "title": "Photon energy in joules",
+  "category": "Science",
+  "path": "projects/science/photon_energy_in_joules.py",
+  "sample": "500 1",
+  "expected": "3.9729e-19"
+ },
+ {
+  "title": "Gravity sandbox",
+  "category": "Science",
+  "path": "projects/science/gravity_sandbox.py",
+  "sample": "10 0 0.1",
+  "expected": "9.9                             ●\n9.71                             ●\n9.41                            ●\n9.02                           ●\n8.53                         ●\n7.94                       ●\n7.25                     ●\n6.47                   ●\n5.59                ●\n4.6             ●\n3.53          ●\n2.35       ●\n1.07   ●\n0.3 ●\n1.23   ●\n2.07      ●\n2.8        ●\n3.44          ●\n3.98           ●\n4.42             ●\n4.76              ●\n5.01               ●\n5.16               ●\n5.21               ●\n5.16               ●"
+ },
+ {
+  "title": "Solar system orbit snapshot",
+  "category": "Science",
+  "path": "projects/science/solar_system_orbit_snapshot.py",
+  "sample": "120",
+  "expected": "Mercury 130.9 degrees\nVenus 192.3 degrees\nEarth 118.3 degrees\nMars 62.9 degrees"
+ },
+ {
+  "title": "Half life remaining",
+  "category": "Science",
+  "path": "projects/science/half_life_remaining.py",
+  "sample": "120 8 24",
+  "expected": "15.0"
+ },
+ {
+  "title": "Cooling curve",
+  "category": "Science",
+  "path": "projects/science/cooling_curve.py",
+  "sample": "90 20 0.15",
+  "expected": "0 90.0\n1 80.25\n2 71.86\n3 64.63\n4 58.42\n5 53.07\n6 48.46\n7 44.5\n8 41.08\n9 38.15\n10 35.62"
+ },
+ {
+  "title": "Wave frequency",
+  "category": "Science",
+  "path": "projects/science/wave_frequency.py",
+  "sample": "340 0.85",
+  "expected": "400.00 Hz"
+ },
+ {
+  "title": "Ideal gas pressure",
+  "category": "Science",
+  "path": "projects/science/ideal_gas_pressure.py",
+  "sample": "1 300 0.025",
+  "expected": "99768.0 Pa"
+ },
+ {
+  "title": "Buoyancy force",
+  "category": "Science",
+  "path": "projects/science/buoyancy_force.py",
+  "sample": "1000 0.02",
+  "expected": "196.2"
+ },
+ {
+  "title": "Mixing water temperatures",
+  "category": "Science",
+  "path": "projects/science/mixing_water_temperatures.py",
+  "sample": "2 80 3 15",
+  "expected": "41.0"
+ },
+ {
+  "title": "Distance between GPS points",
+  "category": "Science",
+  "path": "projects/science/distance_between_gps_points.py",
+  "sample": "28.6 77.2 19.07 72.87",
+  "expected": "1147.25 km"
+ },
+ {
+  "title": "Carbon footprint with custom factors",
+  "category": "Science",
+  "path": "projects/science/carbon_footprint_with_custom_factors.py",
+  "sample": "50 0.18 100 0.7",
+  "expected": "79.0 kg CO2e"
+ },
+ {
+  "title": "Doppler approaching source",
+  "category": "Science",
+  "path": "projects/science/doppler_approaching_source.py",
+  "sample": "440 20",
+  "expected": "467.24"
+ },
+ {
+  "title": "Traffic ring simulation",
+  "category": "Science",
+  "path": "projects/science/traffic_ring_simulation.py",
+  "sample": "1 0 1 1 0 0 0 1",
+  "expected": "🚗·🚗🚗···🚗\n·🚗🚗·🚗··🚗\n🚗🚗·🚗·🚗··\n🚗·🚗·🚗·🚗·\n·🚗·🚗·🚗·🚗\n🚗·🚗·🚗·🚗·\n·🚗·🚗·🚗·🚗\n🚗·🚗·🚗·🚗·\n·🚗·🚗·🚗·🚗\n🚗·🚗·🚗·🚗·\n·🚗·🚗·🚗·🚗\n🚗·🚗·🚗·🚗·"
+ },
+ {
+  "title": "Population logistic growth",
+  "category": "Science",
+  "path": "projects/science/population_logistic_growth.py",
+  "sample": "50 0.2 500",
+  "expected": "0 50.0\n1 59.0\n2 69.4\n3 81.4\n4 95.0\n5 110.4\n6 127.6\n7 146.6\n8 167.3\n9 189.6\n10 213.1\n11 237.6\n12 262.5\n13 287.4\n14 311.9"
+ },
+ {
+  "title": "Snell refraction from air",
+  "category": "Science",
+  "path": "projects/science/snell_refraction_from_air.py",
+  "sample": "45 1.5",
+  "expected": "28.126"
+ },
+ {
+  "title": "Battery runtime",
+  "category": "Science",
+  "path": "projects/science/battery_runtime.py",
+  "sample": "5000 3.7 5 0.8",
+  "expected": "2.96 hours"
+ },
+ {
+  "title": "Escape velocity mass and radius",
+  "category": "Science",
+  "path": "projects/science/escape_velocity_mass_and_radius.py",
+  "sample": "5.972e24 6371000",
+  "expected": "11186.0"
+ },
+ {
+  "title": "Image to ASCII art",
+  "category": "Image lab",
+  "path": "projects/image_lab/image_to_ascii_art.py",
+  "sample": "0 30 90 140/100 200 220 255",
+  "expected": ".-=\n-##@"
+ },
+ {
+  "title": "Photo negative",
+  "category": "Image lab",
+  "path": "projects/image_lab/photo_negative.py",
+  "sample": "0 125 240/5 100 99",
+  "expected": "[[255, 130, 15], [250, 155, 156]]"
+ },
+ {
+  "title": "Clockwise image rotation",
+  "category": "Image lab",
+  "path": "projects/image_lab/clockwise_image_rotation.py",
+  "sample": "1 2 3/4 5 6",
+  "expected": "[(4, 1), (5, 2), (6, 3)]"
+ },
+ {
+  "title": "Mirror horizontal image",
+  "category": "Image lab",
+  "path": "projects/image_lab/mirror_horizontal_image.py",
+  "sample": "1 2 3/4 5 6",
+  "expected": "[[3, 2, 1], [6, 5, 4]]"
+ },
+ {
+  "title": "Threshold mask",
+  "category": "Image lab",
+  "path": "projects/image_lab/threshold_mask.py",
+  "sample": "12 90 255/128 30 190",
+  "expected": "[[0, 0, 1], [1, 0, 1]]"
+ },
+ {
+  "title": "Box blur",
+  "category": "Image lab",
+  "path": "projects/image_lab/box_blur.py",
+  "sample": "0 0 0/0 255 0/0 0 0",
+  "expected": "[64, 42, 64]\n[42, 28, 42]\n[64, 42, 64]"
+ },
+ {
+  "title": "Impulse noise median repair",
+  "category": "Image lab",
+  "path": "projects/image_lab/impulse_noise_median_repair.py",
+  "sample": "1 2 3/3 255 2/4 3 1",
+  "expected": "[[1, 2, 3], [3, 3, 2], [4, 3, 1]]"
+ },
+ {
+  "title": "Horizontal edge map",
+  "category": "Image lab",
+  "path": "projects/image_lab/horizontal_edge_map.py",
+  "sample": "0 1 240 250/1 5 250 255",
+  "expected": "[[1, 239, 10], [4, 245, 5]]"
+ },
+ {
+  "title": "Contrast stretch",
+  "category": "Image lab",
+  "path": "projects/image_lab/contrast_stretch.py",
+  "sample": "50 100 150/110 120 180",
+  "expected": "[[0, 98, 196], [118, 137, 255]]"
+ },
+ {
+  "title": "Gamma correction",
+  "category": "Image lab",
+  "path": "projects/image_lab/gamma_correction.py",
+  "sample": "0 32 64 128 255",
+  "expected": "[0, 99, 136, 186, 255]"
+ },
+ {
+  "title": "RGB to luminance",
+  "category": "Image lab",
+  "path": "projects/image_lab/rgb_to_luminance.py",
+  "sample": "255 128 0",
+  "expected": "145.76"
+ },
+ {
+  "title": "Hex color unpacker",
+  "category": "Image lab",
+  "path": "projects/image_lab/hex_color_unpacker.py",
+  "sample": "#ffaa22",
+  "expected": "(255, 170, 34)"
+ },
+ {
+  "title": "RGB to HSV",
+  "category": "Image lab",
+  "path": "projects/image_lab/rgb_to_hsv.py",
+  "sample": "30 200 150",
+  "expected": "[0.451, 0.85, 0.784]"
+ },
+ {
+  "title": "Nearest neighbour enlargement",
+  "category": "Image lab",
+  "path": "projects/image_lab/nearest_neighbour_enlargement.py",
+  "sample": "1 0/0 1",
+  "expected": "[1, 1, 0, 0]\n[1, 1, 0, 0]\n[0, 0, 1, 1]\n[0, 0, 1, 1]"
+ },
+ {
+  "title": "Image block downsampling",
+  "category": "Image lab",
+  "path": "projects/image_lab/image_block_downsampling.py",
+  "sample": "1 2 3 4/5 6 7 8",
+  "expected": "[3.5, 5.5]"
+ },
+ {
+  "title": "Foreground bounding box",
+  "category": "Image lab",
+  "path": "projects/image_lab/foreground_bounding_box.py",
+  "sample": "0 0 0/0 1 0/0 1 1",
+  "expected": "[(1, 2), (1, 2)]"
+ },
+ {
+  "title": "Image centroid",
+  "category": "Image lab",
+  "path": "projects/image_lab/image_centroid.py",
+  "sample": "1 0/0 3",
+  "expected": "(0.75, 0.75)"
+ },
+ {
+  "title": "Binary dilation",
+  "category": "Image lab",
+  "path": "projects/image_lab/binary_dilation.py",
+  "sample": "0 0 0/0 1 0/0 0 0",
+  "expected": "[1, 1, 1]\n[1, 1, 1]\n[1, 1, 1]"
+ },
+ {
+  "title": "Posterize to four shades",
+  "category": "Image lab",
+  "path": "projects/image_lab/posterize_to_four_shades.py",
+  "sample": "0 20 90 150 255",
+  "expected": "[0, 0, 85, 170, 255]"
+ },
+ {
+  "title": "Alpha blend two rows",
+  "category": "Image lab",
+  "path": "projects/image_lab/alpha_blend_two_rows.py",
+  "sample": "255 0 120/50 60 90",
+  "expected": "[173, 24, 108]"
+ },
+ {
+  "title": "Bayer dot screen",
+  "category": "Image lab",
+  "path": "projects/image_lab/bayer_dot_screen.py",
+  "sample": "100 120 140 160/70 90 130 240",
+  "expected": "●.●.\n...●"
+ },
+ {
+  "title": "Sharpen center pixel",
+  "category": "Image lab",
+  "path": "projects/image_lab/sharpen_center_pixel.py",
+  "sample": "10 20 10/10 35 25/10 20 10",
+  "expected": "100"
+ },
+ {
+  "title": "Crop aspect ratio calculator",
+  "category": "Image lab",
+  "path": "projects/image_lab/crop_aspect_ratio_calculator.py",
+  "sample": "1920 1080 4 3",
+  "expected": "1440 1080"
+ },
+ {
+  "title": "Contrast text picker",
+  "category": "Image lab",
+  "path": "projects/image_lab/contrast_text_picker.py",
+  "sample": "ff9933",
+  "expected": "Black"
+ },
+ {
+  "title": "File extension sorter",
+  "category": "Automation",
+  "path": "projects/automation/file_extension_sorter.py",
+  "sample": "data.csv app.py view.py",
+  "expected": ".csv ['data.csv']\n.py ['app.py', 'view.py']"
+ },
+ {
+  "title": "Bulk rename preview",
+  "category": "Automation",
+  "path": "projects/automation/bulk_rename_preview.py",
+  "sample": "red.jpg blue.jpg",
+  "expected": "red.jpg → photo_001.jpg\nblue.jpg → photo_002.jpg"
+ },
+ {
+  "title": "Filename collision resolver",
+  "category": "Automation",
+  "path": "projects/automation/filename_collision_resolver.py",
+  "sample": "a.txt a.txt a.txt",
+  "expected": "a.txt\na_1.txt\na_2.txt"
+ },
+ {
+  "title": "Natural filename ordering",
+  "category": "Automation",
+  "path": "projects/automation/natural_filename_ordering.py",
+  "sample": "p10 p2 p1",
+  "expected": "['p1', 'p2', 'p10']"
+ },
+ {
+  "title": "Folder sync dry run",
+  "category": "Automation",
+  "path": "projects/automation/folder_sync_dry_run.py",
+  "sample": "a.txt b.txt/b.txt c.txt",
+  "expected": "Copy ['a.txt'] Extra ['c.txt']"
+ },
+ {
+  "title": "Path breadcrumb",
+  "category": "Automation",
+  "path": "projects/automation/path_breadcrumb.py",
+  "sample": "/home/user/projects/demo",
+  "expected": "/ › home › user › projects › demo"
+ },
+ {
+  "title": "Log severity filter",
+  "category": "Automation",
+  "path": "projects/automation/log_severity_filter.py",
+  "sample": "INFO ok;ERROR missing;WARN slow",
+  "expected": "['ERROR missing', 'WARN slow']"
+ },
+ {
+  "title": "HTTP log dashboard",
+  "category": "Automation",
+  "path": "projects/automation/http_log_dashboard.py",
+  "sample": "200 404 500 201 502",
+  "expected": "{'2xx': 2, '4xx': 1, '5xx': 2}"
+ },
+ {
+  "title": "CSV to JSON records",
+  "category": "Automation",
+  "path": "projects/automation/csv_to_json_records.py",
+  "sample": "city,pop;Pune,12;Delhi,30",
+  "expected": "[{\"city\": \"Pune\", \"pop\": \"12\"}, {\"city\": \"Delhi\", \"pop\": \"30\"}]"
+ },
+ {
+  "title": "JSON flatten dictionary",
+  "category": "Automation",
+  "path": "projects/automation/json_flatten_dictionary.py",
+  "sample": "{\"user\":{\"name\":\"Ada\"},\"id\":1}",
+  "expected": "user.name Ada\nid 1"
+ },
+ {
+  "title": "Markdown table generator",
+  "category": "Automation",
+  "path": "projects/automation/markdown_table_generator.py",
+  "sample": "Name,Age;Zee,21;Jan,25",
+  "expected": "| Name | Age |\n| --- | --- |\n| Zee | 21 |\n| Jan | 25 |"
+ },
+ {
+  "title": "Environment names linter",
+  "category": "Automation",
+  "path": "projects/automation/environment_names_linter.py",
+  "sample": "DB_HOST my-key API_KEY",
+  "expected": "['my-key']"
+ },
+ {
+  "title": "Template email preview",
+  "category": "Automation",
+  "path": "projects/automation/template_email_preview.py",
+  "sample": "Ada,Rob,Mia",
+  "expected": "Hello Ada, your report is ready.\nHello Rob, your report is ready.\nHello Mia, your report is ready."
+ },
+ {
+  "title": "Task batching",
+  "category": "Automation",
+  "path": "projects/automation/task_batching.py",
+  "sample": "3 a b c d e f g",
+  "expected": "[['a', 'b', 'c'], ['d', 'e', 'f'], ['g']]"
+ },
+ {
+  "title": "Duplicate line removal",
+  "category": "Automation",
+  "path": "projects/automation/duplicate_line_removal.py",
+  "sample": "one;two;one;three",
+  "expected": "one\ntwo\nthree"
+ },
+ {
+  "title": "Literal replacement preview",
+  "category": "Automation",
+  "path": "projects/automation/literal_replacement_preview.py",
+  "sample": "foo foo bar/foo/baz",
+  "expected": "2 baz baz bar"
+ },
+ {
+  "title": "HTML entity escape",
+  "category": "Automation",
+  "path": "projects/automation/html_entity_escape.py",
+  "sample": "<strong>Tom & Jerry</strong>",
+  "expected": "&lt;strong&gt;Tom &amp; Jerry&lt;/strong&gt;"
+ },
+ {
+  "title": "Ignore pattern matcher",
+  "category": "Automation",
+  "path": "projects/automation/ignore_pattern_matcher.py",
+  "sample": "*.py a.py b.txt c.py",
+  "expected": "['a.py', 'c.py']"
+ },
+ {
+  "title": "Backup retention ages",
+  "category": "Automation",
+  "path": "projects/automation/backup_retention_ages.py",
+  "sample": "0 1 3 7 14 15 21 30 31",
+  "expected": "[0, 1, 3, 7, 14, 21, 30]"
+ },
+ {
+  "title": "Changelog grouping",
+  "category": "Automation",
+  "path": "projects/automation/changelog_grouping.py",
+  "sample": "fix:typo;feat:menu;fix:color",
+  "expected": "{'fix': ['typo', 'color'], 'feat': ['menu']}"
+ },
+ {
+  "title": "Source import inventory",
+  "category": "Automation",
+  "path": "projects/automation/source_import_inventory.py",
+  "sample": "import math; import json as js",
+  "expected": "['math', 'json']"
+ },
+ {
+  "title": "Python identifier inspector",
+  "category": "Automation",
+  "path": "projects/automation/python_identifier_inspector.py",
+  "sample": "class user_id 2name",
+  "expected": "{'class': False, 'user_id': True, '2name': False}"
+ },
+ {
+  "title": "CSV missing field report",
+  "category": "Automation",
+  "path": "projects/automation/csv_missing_field_report.py",
+  "sample": "id,name;1,Ada;2,;3,Bob",
+  "expected": "1 []\n2 []\n3 [1]\n4 []"
+ },
+ {
+  "title": "Disk quota monitor",
+  "category": "Automation",
+  "path": "projects/automation/disk_quota_monitor.py",
+  "sample": "100 23 45 18",
+  "expected": "Remaining 14 Warning"
+ },
+ {
+  "title": "URL parts inspector",
+  "category": "Web tools",
+  "path": "projects/web_tools/url_parts_inspector.py",
+  "sample": "https://example.org:8443/docs?a=1",
+  "expected": "https example.org 8443 /docs a=1"
+ },
+ {
+  "title": "Query decoder",
+  "category": "Web tools",
+  "path": "projects/web_tools/query_decoder.py",
+  "sample": "tag=py&tag=web&q=hello+there",
+  "expected": "{'tag': ['py', 'web'], 'q': ['hello there']}"
+ },
+ {
+  "title": "Tracking parameter cleanup",
+  "category": "Web tools",
+  "path": "projects/web_tools/tracking_parameter_cleanup.py",
+  "sample": "https://example.org/?utm_source=mail&id=7",
+  "expected": "https://example.org/?id=7"
+ },
+ {
+  "title": "URL path encoder",
+  "category": "Web tools",
+  "path": "projects/web_tools/url_path_encoder.py",
+  "sample": "book two/अ",
+  "expected": "book%20two/%E0%A4%85"
+ },
+ {
+  "title": "HTML title reader",
+  "category": "Web tools",
+  "path": "projects/web_tools/html_title_reader.py",
+  "sample": "<title>My site</title>",
+  "expected": "['My site']"
+ },
+ {
+  "title": "Link inventory",
+  "category": "Web tools",
+  "path": "projects/web_tools/link_inventory.py",
+  "sample": "<a href=\"/docs\">Read</a>",
+  "expected": "['/docs']"
+ },
+ {
+  "title": "HTTP request line parser",
+  "category": "Web tools",
+  "path": "projects/web_tools/http_request_line_parser.py",
+  "sample": "GET /docs HTTP/1.1",
+  "expected": "{'method': 'GET', 'path': '/docs', 'protocol': 'HTTP/1.1'}"
+ },
+ {
+  "title": "Pagination planner",
+  "category": "Web tools",
+  "path": "projects/web_tools/pagination_planner.py",
+  "sample": "103 20 6",
+  "expected": "Pages 6 Slice [100, 103]"
+ },
+ {
+  "title": "Exponential retry schedule",
+  "category": "Web tools",
+  "path": "projects/web_tools/exponential_retry_schedule.py",
+  "sample": "5 2",
+  "expected": "[2, 4, 8, 16, 32]"
+ },
+ {
+  "title": "Token bucket simulation",
+  "category": "Web tools",
+  "path": "projects/web_tools/token_bucket_simulation.py",
+  "sample": "0 0 0 0 2 4",
+  "expected": "Allow\nAllow\nAllow\nWait\nAllow\nAllow"
+ },
+ {
+  "title": "JSON schema sketch",
+  "category": "Web tools",
+  "path": "projects/web_tools/json_schema_sketch.py",
+  "sample": "{\"id\":3,\"active\":true}",
+  "expected": "{'id': 'int', 'active': 'bool'}"
+ },
+ {
+  "title": "API response field projection",
+  "category": "Web tools",
+  "path": "projects/web_tools/api_response_field_projection.py",
+  "sample": "[{\"id\":1},{\"id\":2}]",
+  "expected": "[1, 2]"
+ },
+ {
+  "title": "Content length in UTF8",
+  "category": "Web tools",
+  "path": "projects/web_tools/content_length_in_utf8.py",
+  "sample": "Hello 🌍",
+  "expected": "10"
+ },
+ {
+  "title": "Base64 transport encoder",
+  "category": "Web tools",
+  "path": "projects/web_tools/base64_transport_encoder.py",
+  "sample": "Hello web",
+  "expected": "SGVsbG8gd2Vi"
+ },
+ {
+  "title": "MIME type lookup",
+  "category": "Web tools",
+  "path": "projects/web_tools/mime_type_lookup.py",
+  "sample": "diagram.svg",
+  "expected": "image/svg+xml"
+ },
+ {
+  "title": "Version ordering",
+  "category": "Web tools",
+  "path": "projects/web_tools/version_ordering.py",
+  "sample": "1.10.1 1.9.4 1.0.0",
+  "expected": "['1.0.0', '1.9.4', '1.10.1']"
+ },
+ {
+  "title": "HTTP status explainer",
+  "category": "Web tools",
+  "path": "projects/web_tools/http_status_explainer.py",
+  "sample": "429",
+  "expected": "Too Many Requests The user has sent too many requests in a given amount of time (\"rate limiting\")"
+ },
+ {
+  "title": "ISO time to UTC",
+  "category": "Web tools",
+  "path": "projects/web_tools/iso_time_to_utc.py",
+  "sample": "2025-12-12T09:00:00+05:30",
+  "expected": "2025-12-12T03:30:00+00:00"
+ },
+ {
+  "title": "Robots sitemap draft",
+  "category": "Web tools",
+  "path": "projects/web_tools/robots_sitemap_draft.py",
+  "sample": "/ /blog /about",
+  "expected": "<urlset>\n<url><loc>https://example.org/</loc></url>\n<url><loc>https://example.org/blog</loc></url>\n<url><loc>https://example.org/about</loc></url>\n</urlset>"
+ },
+ {
+  "title": "Route parameter matcher",
+  "category": "Web tools",
+  "path": "projects/web_tools/route_parameter_matcher.py",
+  "sample": "/users/45/orders/3",
+  "expected": "('45', '3')"
+ },
+ {
+  "title": "Uptime SLA minutes",
+  "category": "Web tools",
+  "path": "projects/web_tools/uptime_sla_minutes.py",
+  "sample": "99.9 30",
+  "expected": "43.2"
+ },
+ {
+  "title": "Round robin load balancer",
+  "category": "Web tools",
+  "path": "projects/web_tools/round_robin_load_balancer.py",
+  "sample": "3 a b c d e",
+  "expected": "[['a', 'd'], ['b', 'e'], ['c']]"
+ },
+ {
+  "title": "Latency p95 nearest rank",
+  "category": "Web tools",
+  "path": "projects/web_tools/latency_p95_nearest_rank.py",
+  "sample": "23 40 45 15 19 70",
+  "expected": "70"
+ },
+ {
+  "title": "Responsive CSS clamp preview",
+  "category": "Web tools",
+  "path": "projects/web_tools/responsive_css_clamp_preview.py",
+  "sample": "1440 4",
+  "expected": "57.6px"
+ },
+ {
+  "title": "Resume keyword coverage",
+  "category": "Productivity",
+  "path": "projects/productivity/resume_keyword_coverage.py",
+  "sample": "python sql docker/python docker git",
+  "expected": "67% ['sql']"
+ },
+ {
+  "title": "Pomodoro schedule minutes",
+  "category": "Productivity",
+  "path": "projects/productivity/pomodoro_schedule_minutes.py",
+  "sample": "3 25",
+  "expected": "1 0 25\n2 30 55\n3 60 85"
+ },
+ {
+  "title": "Date weekday finder",
+  "category": "Productivity",
+  "path": "projects/productivity/date_weekday_finder.py",
+  "sample": "2026-01-01",
+  "expected": "Thursday"
+ },
+ {
+  "title": "Working days inclusive",
+  "category": "Productivity",
+  "path": "projects/productivity/working_days_inclusive.py",
+  "sample": "2026-02-01/2026-02-28",
+  "expected": "20"
+ },
+ {
+  "title": "Monthly calendar printer",
+  "category": "Productivity",
+  "path": "projects/productivity/monthly_calendar_printer.py",
+  "sample": "2028 2",
+  "expected": "February 2028\nMo Tu We Th Fr Sa Su\n    1  2  3  4  5  6\n 7  8  9 10 11 12 13\n14 15 16 17 18 19 20\n21 22 23 24 25 26 27\n28 29"
+ },
+ {
+  "title": "ISO week planner",
+  "category": "Productivity",
+  "path": "projects/productivity/iso_week_planner.py",
+  "sample": "2025-07-04",
+  "expected": "2025-06-30\n2025-07-01\n2025-07-02\n2025-07-03\n2025-07-04\n2025-07-05\n2025-07-06"
+ },
+ {
+  "title": "Spaced repetition dates",
+  "category": "Productivity",
+  "path": "projects/productivity/spaced_repetition_dates.py",
+  "sample": "2026-01-05",
+  "expected": "['2026-01-06', '2026-01-08', '2026-01-12', '2026-01-19', '2026-02-04']"
+ },
+ {
+  "title": "Overlapping meeting slot",
+  "category": "Productivity",
+  "path": "projects/productivity/overlapping_meeting_slot.py",
+  "sample": "9 15 11 14",
+  "expected": "(11, 14)"
+ },
+ {
+  "title": "Study time proportional split",
+  "category": "Productivity",
+  "path": "projects/productivity/study_time_proportional_split.py",
+  "sample": "120 3 2 1",
+  "expected": "[60.0, 40.0, 20.0]"
+ },
+ {
+  "title": "Round robin tournament",
+  "category": "Productivity",
+  "path": "projects/productivity/round_robin_tournament.py",
+  "sample": "Red Blue Gold Green",
+  "expected": "('Red', 'Blue')\n('Red', 'Gold')\n('Red', 'Green')\n('Blue', 'Gold')\n('Blue', 'Green')\n('Gold', 'Green')"
+ },
+ {
+  "title": "Priority task queue",
+  "category": "Productivity",
+  "path": "projects/productivity/priority_task_queue.py",
+  "sample": "2:mail 1:review 4:read",
+  "expected": "['1:review', '2:mail', '4:read']"
+ },
+ {
+  "title": "Habit weekly report",
+  "category": "Productivity",
+  "path": "projects/productivity/habit_weekly_report.py",
+  "sample": "1 1 0 1 0 1 1",
+  "expected": "Week 1 71%"
+ },
+ {
+  "title": "Exam target score",
+  "category": "Productivity",
+  "path": "projects/productivity/exam_target_score.py",
+  "sample": "72 60 80",
+  "expected": "92.0"
+ },
+ {
+  "title": "Flashcard grader",
+  "category": "Productivity",
+  "path": "projects/productivity/flashcard_grader.py",
+  "sample": "Paris=Paris;4=5;blue=Blue",
+  "expected": "2 of 3"
+ },
+ {
+  "title": "Packing checklist",
+  "category": "Productivity",
+  "path": "projects/productivity/packing_checklist.py",
+  "sample": "keys phone ticket / phone keys",
+  "expected": "Missing ['ticket']"
+ },
+ {
+  "title": "Fuel stop planner",
+  "category": "Productivity",
+  "path": "projects/productivity/fuel_stop_planner.py",
+  "sample": "300 120 100 150 90",
+  "expected": "Refuel before 3\nRange left 60"
+ },
+ {
+  "title": "Book completion days",
+  "category": "Productivity",
+  "path": "projects/productivity/book_completion_days.py",
+  "sample": "356 22",
+  "expected": "Day 1 through page 22\nDay 2 through page 44\nDay 3 through page 66\nDay 4 through page 88\nDay 5 through page 110\nDay 6 through page 132\nDay 7 through page 154\nDay 8 through page 176\nDay 9 through page 198\nDay 10 through page 220\nDay 11 through page 242\nDay 12 through page 264\nDay 13 through page 286\nDay 14 through page 308\nDay 15 through page 330\nDay 16 through page 352\nDay 17 through page 356"
+ },
+ {
+  "title": "Download ETA MB Mbps",
+  "category": "Productivity",
+  "path": "projects/productivity/download_eta_mb_mbps.py",
+  "sample": "1024 15",
+  "expected": "546.1 seconds"
+ },
+ {
+  "title": "Conference room count",
+  "category": "Productivity",
+  "path": "projects/productivity/conference_room_count.py",
+  "sample": "9 12 11 14 12 16",
+  "expected": "2"
+ },
+ {
+  "title": "Meeting minutes actions",
+  "category": "Productivity",
+  "path": "projects/productivity/meeting_minutes_actions.py",
+  "sample": "Discuss design;TODO Sam review;TODO Jo build",
+  "expected": "['Sam review', 'Jo build']"
+ },
+ {
+  "title": "Weighted decision matrix",
+  "category": "Productivity",
+  "path": "projects/productivity/weighted_decision_matrix.py",
+  "sample": "3 2 8 6 5 10",
+  "expected": "{'Option A': 36.0, 'Option B': 35.0}"
+ },
+ {
+  "title": "Deadline countdown",
+  "category": "Productivity",
+  "path": "projects/productivity/deadline_countdown.py",
+  "sample": "2026-01-01 2026-02-12",
+  "expected": "42 days"
+ },
+ {
+  "title": "Laundry bin packing",
+  "category": "Productivity",
+  "path": "projects/productivity/laundry_bin_packing.py",
+  "sample": "10 4 5 6 2 3",
+  "expected": "[[6, 4], [5, 3, 2]]"
+ },
+ {
+  "title": "Shift roster rotation",
+  "category": "Productivity",
+  "path": "projects/productivity/shift_roster_rotation.py",
+  "sample": "Sam Lee Ana",
+  "expected": "Monday Sam\nTuesday Lee\nWednesday Ana\nThursday Sam\nFriday Lee\nSaturday Ana\nSunday Sam"
+ }
+]
