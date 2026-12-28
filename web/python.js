@@ -1,12 +1,16 @@
-importScripts("./runtime/pyodide.js")
-const ready=loadPyodide({indexURL:new URL("./runtime/",self.location).href})
-ready.then(()=>postMessage({ready:true})).catch(e=>postMessage({fatal:String(e)}))
-onmessage=async({data:{code,input}})=>{
- try{
- const py=await ready
- py.globals.set('_source',code)
- py.globals.set('_text',input)
- const output=py.runPython(`
+importScripts("./runtime/pyodide.js");
+const ready = loadPyodide({
+  indexURL: new URL("./runtime/", self.location).href,
+});
+ready
+  .then(() => postMessage({ ready: true }))
+  .catch((e) => postMessage({ fatal: String(e) }));
+onmessage = async ({ data: { code, input } }) => {
+  try {
+    const py = await ready;
+    py.globals.set("_source", code);
+    py.globals.set("_text", input);
+    const output = py.runPython(`
 import io, contextlib, sys, traceback
 def _execute(source,text):
     class Limit(io.StringIO):
@@ -24,7 +28,11 @@ def _execute(source,text):
     finally:
         sys.stdin=prev
 _execute(_source,_text)
-`)
- postMessage({output})
- }catch(e){postMessage({error:String(e).split('File "project.py"').pop().slice(-1500)})}
-}
+`);
+    postMessage({ output });
+  } catch (e) {
+    postMessage({
+      error: String(e).split('File "project.py"').pop().slice(-1500),
+    });
+  }
+};

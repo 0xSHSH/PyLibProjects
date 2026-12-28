@@ -23,3 +23,35 @@ jobs:
           python -m http.server 8123 --bind 127.0.0.1 -d dist &
           sleep 1
           python tests/browser.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: screens
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: dist
+  deploy:
+    needs: checks
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test live site
+        env:
+          LIVE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          pip install playwright
+          playwright install chromium
+          python tests/browser.py
