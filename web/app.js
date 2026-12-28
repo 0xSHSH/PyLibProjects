@@ -116,7 +116,9 @@ ${stats()}<div class="line"><h2>Project library</h2><span id="count"></span></di
   update();
 }
 function roadmap() {
-  const ordered = levels.flatMap((l) => items.filter((v) => v.level === l));
+  const buckets = topics.map(t=>levels.flatMap(l=>items.filter(v=>v.category===t&&v.level===l)))
+ const ordered = []
+ while(buckets.some(b=>b.length))for(const b of buckets)if(b.length)ordered.push(b.shift())
   app.innerHTML = `<h1>Learning path</h1>${stats()}<p>Pass one sample each day. Earn 10 XP once per project. Progress lives in this browser.</p>
  <div class="line">${[1, 10, 30, 100, 336].map((n) => "<b>" + (db.done.length >= n ? "🏅" : "○") + " " + n + " passed</b>").join("")}<button id="share">Download progress card</button></div>
  <h2>Daily practice</h2><select aria-label="Plan" id="plan"><option value="30">30 days</option><option value="100">100 days</option></select><ol id="days"></ol>`;
@@ -172,7 +174,7 @@ function play(v) {
  <small>OUTPUT</small><pre id="output" role="status">Press Run or Ctrl + Enter.</pre>
  ${slug(v) === "virtual_piano_frequencies" ? '<button id="sound">♫ Play notes</button>' : ""}
  <details><summary>Expected sample output</summary><pre>${esc(v.expected)}</pre></details>
- <details><summary>Challenge & hint</summary><p>Try changing the sample for ${esc(v.title)}. Add a guard for invalid input, then test that the original sample still passes.</p><p>Hint · ${esc(v.hint || "Inspect the input conversion before the first calculation.")}</p><button id="blank">Start from scratch</button> <button id="solution">Show solution</button></details></section></div>
+ <details><summary>Challenge & hint</summary><p>${esc(v.task)}. Keep the original sample as a regression check.</p><p>Hint · ${esc(v.hint || "Inspect the input conversion before the first calculation.")}</p><button id="blank">Start from scratch</button> <button id="solution">Show solution</button></details></section></div>
  <p>Python loads on the first run. Enter one line per input() call. Tests use the original sample. Run only trusted code. A worker keeps the interface responsive but cannot guarantee isolation from malicious code.</p><a href="${repo}/blob/main/${v.path}">View source ↗</a>`;
   const code = $("code"),
     input = $("input"),

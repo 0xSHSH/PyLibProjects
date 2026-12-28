@@ -1,1 +1,3 @@
 dist/
+screens/tmp/
+pyodide-*.tgz

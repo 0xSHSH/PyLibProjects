@@ -5,6 +5,8 @@ import heapq
 s = input().strip()
 
 grid = [r.strip() for r in s.split("/")]
+if not all(grid) or grid[0][0] != "." or grid[-1][-1] != ".":
+    raise ValueError("Start and goal must be open dots")
 goal = (len(grid) - 1, len(grid[-1]) - 1)
 q = [(0, 0, (0, 0), [])]
 seen = set()

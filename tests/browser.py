@@ -50,6 +50,11 @@ with sync_playwright() as pw:
         page.click("#run")
         page.wait_for_selector("#output:has-text('OOPS')")
         page.click("#reset")
+        if width == 1440:
+            page.fill("#code", "while True: pass")
+            page.click("#run")
+            page.wait_for_selector("#output:has-text('Execution stopped')")
+            page.click("#reset")
         with page.expect_download() as dl:
             page.click("#download")
         assert dl.value.suggested_filename.endswith(".py")

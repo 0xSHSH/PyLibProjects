@@ -2,7 +2,8 @@
 
 s = input().strip()
 
-assert len(s) == 9
+if len(s)!=9 or set(s)-set("XO.") or s.count("X")!=s.count("O"):
+    raise ValueError("Use nine cells with equal X and O counts and dots for empty cells")
 import functools
 
 

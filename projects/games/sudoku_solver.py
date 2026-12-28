@@ -5,7 +5,14 @@ import textwrap
 s = input().strip()
 
 b = s.replace("/", "")
-assert len(b) == 16
+if len(b) != 16 or set(b) - set("1234."):
+    raise ValueError("Use four rows of 1–4 and dots")
+units = [b[i:i+4] for i in range(0,16,4)] + [b[i::4] for i in range(4)]
+units += [b[i:i+2] + b[i+4:i+6] for i in (0,2,8,10)]
+for unit in units:
+    digits = unit.replace(".", "")
+    if len(set(digits)) != len(digits):
+        raise ValueError("Conflicting Sudoku clues")
 
 
 def solve(b):

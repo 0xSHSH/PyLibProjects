@@ -13,6 +13,7 @@ assert len(items)>=336
 assert len({v['path'] for v in items}) == len(items)
 assert {v['path'] for v in items} == {p.as_posix() for p in Path('projects').rglob('*.py')}
 assert len({v['title'] for v in items}) == len(items)
+assert len({Path(v['path']).stem for v in items}) == len(items)
 seen=set()
 for i,v in enumerate(items):
     src=Path(v['path']).read_text()
@@ -24,6 +25,8 @@ for i,v in enumerate(items):
     with contextlib.redirect_stdout(io.StringIO()) as stream:
         exec(src,{'input':lambda:v['sample']})
     assert stream.getvalue().strip()==v['expected'],v['title']
+    lines = [line for line in src.splitlines() if line.strip() and not line.startswith(('"""','import ','s = input'))]
+    v['hint'] = "Trace this line with the sample first — " + next((line.strip() for line in lines if any(k in line for k in ['for ', 'if ', 'while ', 'sum(', 'round('])), lines[-1].strip())[:110]
     steps=len(list(ast.walk(tree)))
     v.update(source=src,level='Beginner' if steps<65 else 'Intermediate' if steps<145 else 'Advanced',minutes=max(5,5*(1+steps//40)))
 print(len(items),'distinct programs matched the sample snapshots')
